@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="lo">
 <head>
-<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-F97zZ7dYRHR6RjI4U1bVmBaAfJOZ6YSTSQ8hOhwnPtU='; style-src 'unsafe-inline'; font-src data:; img-src 'self' data: blob:; media-src data: blob:; connect-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; worker-src 'self'; manifest-src 'self'"><meta name="referrer" content="no-referrer">
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Mq2BBxneO0Nc6GenKLN163tFDhb4GVlMiF6bg46t8k8='; style-src 'unsafe-inline'; font-src data:; img-src 'self' data: blob:; media-src data: blob:; connect-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; worker-src 'self'; manifest-src 'self'"><meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>ນົກນ້ອຍຮຽນລາວ</title>
 <meta name="claude:search" content="Lao reading game for kindergarten children: 27 consonants, 28 vowels, numbers 0 to 10 and sound mixing, each with a spoken voice. Six games: listen and choose, picture guess, pairs, bubbles, letter tracing and counting. A small bird grows as the child earns stars. Bright sky and hill scene. Lao alphabet app, ABC game.">
@@ -545,7 +545,7 @@ R.draw=n=>{const D=DR[n],st=D?D[1]:[];let k=0,col=4,wd=12,dn=false,lx,ly,H=[],pt
 /* a pause for the eyes after twenty minutes */
 R.rest=()=>{head('ພັກສາຍຕາ');let s=20;m.innerHTML=`<div class="end"><div class="bob new">${bird()}</div><p>ຫຼິ້ນດົນແລ້ວ ພັກສາຍຕາກ່ອນເດີ</p><p id="cd2" style="font-size:64px">${s}</p><p style="font-size:20px">ເບິ່ງໄກໆ ດື່ມນ້ຳ ແລ້ວຄ່ອຍມາຮຽນຕໍ່</p></div>`;const f=()=>{if(--s<=0)return go('home');$('#cd2').textContent=s;later(f,1000)};later(f,1000)};
 const DONATE={img:'',text:''}; // fill with the owner's QR picture key and account text
-const LINK='https://claude.ai/artifact/FQxXBMreyEMAQyPivBzRv6';
+const LINK='https://cndhomecenter-droid.github.io/hianlao/';
 async function share(){const d={title:'ຮຽນໜັງສືລາວ',text:'ສະບາຍດີ ມາຮຽນໜັງສືກັບ ຟີນິກເດີ',url:PWA?location.href:LINK};
   if(navigator.share)try{await navigator.share(d);return}catch(e){if(e.name==='AbortError')return}
   let ok=false;try{await navigator.clipboard.writeText(d.text+' '+d.url);ok=true}catch(e){}
